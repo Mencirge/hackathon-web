@@ -1,0 +1,12 @@
+/*
+Theme Name: Mi Tema Base
+Author: Equipo Hackathon
+Description: Tema base sencillo para el proyecto.
+Version: 1.0
+*/
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+

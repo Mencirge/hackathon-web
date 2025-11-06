@@ -1,0 +1,22 @@
+# --- ARCHIVOS QUE NO SE SUBEN A GITHUB ---
+
+# Archivos del entorno local de WordPress
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# Configuración del servidor local
+wp-config.php
+
+# Archivos de logs y temporales
+*.log
+*.tmp
+*.bak
+
+# Archivos del sistema (Windows / Mac)
+.DS_Store
+Thumbs.db
+
+# Carpetas de XAMPP
+xampp/
+htdocs/
